@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated Feast state and feature artifacts
+data/
+feature_repo/data/
+feature_repo/.feast/
+
+# Keep the large raw CSV local; it is already present in this workspace.
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+*.csv
+PS_20174392719_1491204439457_log.csv

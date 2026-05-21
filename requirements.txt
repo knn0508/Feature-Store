@@ -1,0 +1,7 @@
+feast[redis]==0.63.0
+pandas>=2.2,<3.0
+pyarrow>=16,<22
+redis>=5,<7
+scikit-learn>=1.5,<2.0
+jupyterlab>=4,<5
+

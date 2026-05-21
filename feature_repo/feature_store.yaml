@@ -1,0 +1,11 @@
+project: paysim_feature_store
+registry: data/registry.db
+provider: local
+offline_store:
+  type: file
+online_store:
+  type: redis
+  connection_string: "localhost:6379"
+  key_ttl_seconds: 604800
+entity_key_serialization_version: 3
+
